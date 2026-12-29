@@ -49,5 +49,6 @@ def main():
     app.add_handler(CallbackQueryHandler(verify_callback, pattern="^verify_unlock$"))
     app.run_polling()
 
-if __main__":
+if __name__ == "__main__":
+    
     main()
