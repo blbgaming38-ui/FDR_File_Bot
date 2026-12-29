@@ -1,4 +1,4 @@
-import os
+import os import asyncio
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, CallbackQueryHandler, ContextTypes
 
@@ -51,4 +51,4 @@ def main():
 
 if __name__ == "__main__":
     
-    main()
+    asyncio.run(main())
